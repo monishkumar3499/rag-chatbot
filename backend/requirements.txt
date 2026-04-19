@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+faiss-cpu
+google-genai
+python-dotenv
+beautifulsoup4
+feedparser
+numpy
